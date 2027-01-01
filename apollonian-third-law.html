@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>The Apollonian's Third Law | Kathryn Crawshaw</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+
+    <body>
+
+        <header>
+            <h1>Kathryn Crawshaw</h1>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="../poems.html" class="active">Poetry</a>
+                <a href="../collections.html">Collections</a>
+                <a href="../about.html">About</a>
+            </nav>
+        </header>
+
+        <main class="poem-page">
+
+            <a href="../poems.html" class="back-link">
+                ← Back to Poetry
+            </a>
+
+            <h2>The Apollonian's Third Law</h2>
+
+            <time class="poem-date" datetime="2025-11-30">
+                November 30, 2025
+            </time>
+
+            <div class="poem-body">
+                <p>                  
+                    There’s no good success<br>
+                    Without a little error.<br>
+                    Our desire to express,<br>
+                    Will always be a bearer,<br>
+                    Forging ignorant scars:<br>
+                    Ghosts from the wearer. <br><br>
+
+                    Fortune’s past revel in tragic now, <br>
+                    Your once sought Monster; <br>
+                    A Murderer to disavow. <br><br>
+
+                    Symmetrical sin engraved in might,<br>
+                    Marshall’st to unsheathe delight;<br>
+                    Resulting power turned fright, <br>
+                    Prompting to blow the light. <br><br>
+
+                    An epic journey to rekindle.<br>
+                    To sacrifice mutiny,<br>
+                    Bolt strikes not ‘fore they dwindle. <br>
+                    Ruthless mercy upon thy cult,<br>
+                    Haunting friends hurt thy spindle.<br><br>
+
+                    Ricocheting actions of passions, <br>
+                    Always return assassin reactions. <br>
+                </p>            
+            </div>
+        </main>
+        <script>
+            const backButton = document.querySelector(".back-link");
+
+            if (window.location.search.includes("from=collections")) {
+                backButton.href = "../collections.html";
+                backButton.textContent = "← Back to Collections";
+            }
+        </script>
+    </body>
+    </html>

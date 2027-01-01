@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Before She Leaves | Kathryn Crawshaw</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+
+    <body>
+
+        <header>
+            <h1>Kathryn Crawshaw</h1>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="../poems.html" class="active">Poetry</a>
+                <a href="../collections.html">Collections</a>
+                <a href="../about.html">About</a>
+            </nav>
+        </header>
+
+        <main class="poem-page">
+
+            <a href="../poems.html" class="back-link">
+                ← Back to Poetry
+            </a>
+
+            <h2>Before She Leaves</h2>
+
+            <time class="poem-date" datetime="2026-04-29">
+                April 29, 2026
+            </time>
+
+            <div class="poem-body">
+                <p>
+                    Distance closes the gap,<br><br>
+
+                    Between the new and old.<br>
+                    Time re-writes itself, snap;<br>
+                    Familiarities tarnish with gold.<br>
+                    Now-blue memories scatter about,<br>
+                    Only refusal to hear them out.<br>
+                    Indifference is key<br>
+                    When with your heart,<br>
+                    She chooses to flee.<br>
+                    No matter motivation,<br>
+                    The choice still hurts.<br><br>
+
+                    Especially when solidation,<br>
+                    Is all physical sensation. <br><br>
+
+                    May be forgotten -<br>
+                    I hope not -<br>
+                    Try to keep whatever knot tied<br>
+                    With those who’ve tried. <br>
+                </p>            
+            </div>
+        </main>
+        <script>
+            const backButton = document.querySelector(".back-link");
+
+            if (window.location.search.includes("from=collections")) {
+                backButton.href = "../collections.html";
+                backButton.textContent = "← Back to Collections";
+            }
+        </script>
+    </body>
+    </html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Lonely Roads, Please Take Me Home | Kathryn Crawshaw</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+
+    <body>
+
+        <header>
+            <h1>Kathryn Crawshaw</h1>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="../poems.html" class="active">Poetry</a>
+                <a href="../collections.html">Collections</a>
+                <a href="../about.html">About</a>
+            </nav>
+        </header>
+
+        <main class="poem-page">
+
+            <a href="../poems.html" class="back-link">
+                ← Back to Poetry
+            </a>
+
+            <h2>Lonely Roads, Please Take Me Home</h2>
+
+            <time class="poem-date" datetime="2026-01-28">
+                January 28, 2026
+            </time>
+
+            <div class="poem-body">
+                <p>
+                    Fuel gets increasingly expensive,<br>
+                    As long as the roads are long.<br>
+                    Twists and turns; messing thoughts.<br>
+                    Constant acceleration no stops. <br>
+                    When new, energy's expansive,<br>
+                    Now old, too much brings wear. <br><br>
+
+                    Sensors broken, says full tank;<br>
+                    Lasts maybe a few days, if lucky. <br>
+                    Engine light still on from last month. <br>
+                    Coolant replaced yesterday;<br>
+                    Says I need to add more again. <br><br>
+
+                    Airbags been broken for years, <br>
+                    I hope I won't need those. <br>
+                    I'll survive if I move slow, <br>
+                    But traffic needs me to be fast. <br>
+                    I'm white knuckling for now.<br>
+                    Wish me luck, I'll survive somehow. <br>
+
+                    Anyone who tries to help, can't.<br>
+                    Backseat drivers, can't stand them!<br>
+                    It's always "Let me help with directions!" <br>
+                    "You should stop at this rest stop!"<br> 
+                    "You're going too.."<br>
+                    <span class="indent">
+                        "SHUT UP LET ME DRIVE!"
+                    </span><br><br>
+                    I blast my music to drown them out. <br>
+                    Don't know if they're still back there,<br>
+                    Or if they quietly escaped. <br>
+                    I'm honestly scared to look,<br>
+                    My heart knows the answer. <br><br>
+
+                    Where am I going again?<br>
+                    Home... right, I forgot. <br>
+                    What's that look like? <br>
+                    It's been so long since I left.<br>
+                    I don't even know if it's still there,<br>
+                    Waiting for me like I never left.<br><br>
+
+                    Lonely roads, take me home,<br>
+                    To the grounds I used to roam.<br>
+                    Maybe once I arrive,<br>
+                    All will be known. <br>
+                </p>            
+            </div>
+        </main>
+        <script>
+            const backButton = document.querySelector(".back-link");
+
+            if (window.location.search.includes("from=collections")) {
+                backButton.href = "../collections.html";
+                backButton.textContent = "← Back to Collections";
+            }
+        </script>
+    </body>
+    </html>
+
+   

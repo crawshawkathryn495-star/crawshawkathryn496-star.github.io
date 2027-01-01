@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>The Apollonian's First Law | Kathryn Crawshaw</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+
+    <body>
+
+        <header>
+            <h1>Kathryn Crawshaw</h1>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="../poems.html" class="active">Poetry</a>
+                <a href="../collections.html">Collections</a>
+                <a href="../about.html">About</a>
+            </nav>
+        </header>
+
+        <main class="poem-page">
+
+            <a href="../poems.html" class="back-link">
+                ← Back to Poetry
+            </a>
+
+            <h2>The Apollonian's First Law</h2>
+
+            <time class="poem-date" datetime="2025-12-09">
+                December 9, 2025
+            </time>
+
+            <div class="poem-body">
+                <p>
+                    Time stands still with no reactions,<br>
+                    Up till it’s met with actions of passions. <br>
+                    Continual time endless loops;<br>
+                    When one small force shoots,<br>
+                    It remaps all known routes. <br><br>
+
+                    Lonely day lost in the sway, <br>
+                    Desire no push to disarray.<br>
+                    But not much is needed, <br>
+                    To make my mask depleted,<br>
+                    Still keeping my shield for today. <br><br>
+
+                    New faces surround, <br>
+                    Didn’t know until I found, <br>
+                    The lighthearted soul <br>
+                    That directionally changed my poles.<br>
+                </p>            
+            </div>
+        </main>
+        <script>
+            const backButton = document.querySelector(".back-link");
+
+            if (window.location.search.includes("from=collections")) {
+                backButton.href = "../collections.html";
+                backButton.textContent = "← Back to Collections";
+            }
+        </script>
+    </body>
+    </html>

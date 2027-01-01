@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Shopworn Tapeworm | Kathryn Crawshaw</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+
+    <body>
+
+        <header>
+            <h1>Kathryn Crawshaw</h1>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="../poems.html" class="active">Poetry</a>
+                <a href="../collections.html">Collections</a>
+                <a href="../about.html">About</a>
+            </nav>
+        </header>
+
+        <main class="poem-page">
+
+            <a href="../poems.html" class="back-link">
+                ← Back to Poetry
+            </a>
+
+            <h2>Shopworn Tapeworm</h2>
+
+            <time class="poem-date" datetime="2026-02-02">
+                February 2, 2026
+            </time>
+
+            <div class="poem-body">
+                <p>
+                    Early beginnings, winter settles.<br>
+                    We bury our trash with its past,<br>
+                    "New year new me, this time it'll last." January froze what was savored;<br>
+                    Putrid spoiled carnage. <br>
+                    Snow pilling atop past's tomb; <br>
+                    Simply icing the wound. <br>
+                    Yesterday wafts from the garbage,<br>
+                    Flies, maggots, ants call it treasure.<br>
+                    Let the snow pile atop, <br>
+                    It'll only continue to stink. <br>
+                    Proper disposal from the start, <br>
+                    That's the only prevention. <br>
+                    Otherwise, reuse your garbage,<br>
+                    Burying only brings the damage. <br>
+                </p>            
+            </div>
+        </main>
+        <script>
+            const backButton = document.querySelector(".back-link");
+
+            if (window.location.search.includes("from=collections")) {
+                backButton.href = "../collections.html";
+                backButton.textContent = "← Back to Collections";
+            }
+        </script>
+    </body>
+    </html>
+
+   

@@ -1,0 +1,504 @@
+/* Website color palette */
+:root {
+    --background: #10141F;
+    --text: #F6F4EF;
+    --accent: #C4AF80;
+    --secondary: #9299A8;
+}
+
+/* General page styling */
+body {
+    margin: 0;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: Georgia, serif;
+    line-height: 1.7;
+}
+
+/* Header and navigation */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px 8%;
+    border-bottom: 1px solid #343945;
+}
+
+header hl {
+    font-size: 28px;
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+
+/* Navigation links */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--secondary);
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+nav a:hover{
+    color: var(--accent);   
+}
+
+/* Main homepage content */
+main {
+    padding: 100px 20px;
+    text-align: center;
+    max-width: 900px;
+    margin: auto;
+}
+
+main h2 {
+    font-size: 48px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+main p { 
+    color: var(--secondary);
+    font-size: 18px;
+}
+
+/*Hero section */
+.hero {
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 0 80px;
+}
+
+.celestial-symbol {
+    color: var(--accent);
+    font-size: 36px;
+}
+
+.hero h2 {
+    font-size: clamp(40px, 6vw, 76px);
+    line-height: 1.2;
+    margin: 25px 0;
+}
+
+.hero p {
+    max-width: 550px;
+    margin-bottom: 35px;
+}
+
+/* Main button */
+.button {
+    display: inline-block;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    padding: 12px 30px;
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.button:hover {
+    background-color: var(--accent);
+    color: var(--background);
+}
+
+/* Featured collection */
+.featured {
+    border-top: 1px solid #343945;
+    padding: 60px 0;
+    text-align: left;
+}
+
+.eyebrow {
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-family: Arial, sans-serif;
+}
+
+.featured .eyebrow {
+    color: var(--accent);
+    font-size: 12px;
+}
+
+.featured h2 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.text-link {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+}
+
+
+/* Current navigation page */
+nav a.active {
+    color: var(--accent);
+}
+
+/* Poetry archive */
+.archive {
+    text-align: left;
+    max-width: 850px;
+}
+
+.archive h2 {
+    font-size: 48px;
+    margin-bottom: 50px;
+}
+
+/* Individual archive entries */
+.poem-entry {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 0;
+    border-bottom: 1px solid #343945;
+    text-decoration: none;
+    color: var(--text);
+    transition: color 0.3s;
+}
+
+.poem-entry h3 {
+    margin: 0 0 5px;
+    font-size: 26px;
+    font-weight: normal;
+}
+
+.poem-entry time {
+    color: var(--secondary);
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.poem-entry span {
+    color: var(--accent);
+}
+
+.poem-entry:hover {
+    color: var(--accent);
+}
+
+
+/* Single-column poetry archive */
+main.archive {
+    max-width: 1000px;
+    padding: 25px 5%;
+}
+
+.poem-list {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+/* Compact poem entries */
+.poem-entry {
+    padding: 7px 0;
+    align-items: center;
+}
+
+.poem-entry > div {
+    display: grid;
+    grid-template-columns: 175px minmax(0, 1fr);
+    align-items: baseline;
+    gap: 20px;
+    flex: 1;
+}
+
+/* Position the date before the title */
+.poem-entry time {
+    grid-column: 1;
+    grid-row: 1;
+    color: var(--secondary);
+    font-size: 13px;
+}
+
+/* Position the title after the date */
+.poem-entry h3 {
+    grid-column: 2;
+    grid-row: 1;
+    font-size: 18px;
+    margin: 0;
+}
+
+/* Adjust spacing for mobile devices */
+@media (max-width: 600px) {
+    .poem-entry > div {
+        grid-template-columns: 110px minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .poem-entry time {
+        font-size: 11px;
+    }
+
+    .poem-entry h3 {
+        font-size: 16px;
+    }
+}
+
+
+/* Individual poem reading layout */
+main.poem-page {
+    max-width: 700px;
+    padding: 50px 20px;
+    text-align: left;
+}
+
+.back-link {
+    color: var(--accent);
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.poem-page h2 {
+    font-size: 48px;
+    font-weight: normal;
+    margin: 35px 0 5px;
+}
+
+.poem-date {
+    color: var(--secondary);
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.poem-body {
+    margin-top: 35px;
+    border-top: 1px solid #343945;
+    padding-top: 20px;
+}
+
+.poem-body p {
+    font-family: Georgia, serif;
+    color: var(--text);
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 1.5em;
+}
+.indent {
+    display: inline-block;
+    padding-left: 2em;
+}
+
+/* Your Typical Bookmine */
+.bookmine-page .poem-body {
+    text-align: center;
+}
+
+/* Left-aligned dialogue */
+.bookmine-page .voice-left {
+    display: block;
+    text-align: left;
+}
+
+/* Right-aligned dialogue */
+.bookmine-page .voice-right {
+    display: block;
+    text-align: right;
+}
+/* Author's notes */
+.authors-note {
+    margin-top: 50px;
+    padding: 20px 0;
+    border-top: 1px solid #343945;
+}
+
+.authors-note h3 {
+    color: var(--accent);
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: normal;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.authors-note p {
+    color: var(--secondary);
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-style: italic;
+    line-height: 1.8;
+}
+
+/* Constellation collection */
+main.constellation-page {
+    max-width: 900px;
+    padding: 40px 5%;
+}
+
+.constellation {
+    position: relative;
+    margin: 50px auto;
+}
+
+.constellation-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.constellation-list li {
+    position: relative;
+    height: 95px;
+    --point: var(--x);
+}
+
+.constellation-list a {
+    display: block;
+    position: relative;
+    height: 100%;
+    color: var(--text);
+    text-decoration: none;
+}
+
+/* Individual stars */
+.star {
+    position: absolute;
+    left: var(--point);
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 25px;
+    color: var(--accent);
+    z-index: 2;
+    transition: text-shadow 0.3s;
+}
+
+/* Poem titles */
+.star-label {
+    position: absolute;
+    left: calc(var(--point) + 25px);
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: left;
+    font-size: 18px;
+}
+
+.right .star-label {
+    left: 5px;
+    right: calc(100% - var(--point) + 25px);
+    text-align: right;
+}
+
+.star-label time {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: var(--secondary);
+}
+
+/* Highlight the Apollonian trilogy */
+.trilogy .star {
+    color: #F4D98B;
+    font-size: 30px;
+}
+
+.constellation-list a:hover .star {
+    text-shadow: 0 0 15px var(--accent);
+}
+
+.constellation-list a:hover .star-label {
+    color: var(--accent);
+}
+
+/* Connecting lines */
+.constellation-lines {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.constellation-line {
+    position: absolute;
+    height: 1px;
+    background: var(--accent);
+    opacity: 0.4;
+    transform-origin: left center;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    .constellation-list li {
+        --point: 20px;
+    }
+
+    .constellation-list li .star-label {
+        left: 45px;
+        right: 5px;
+        text-align: left;
+        font-size: 16px;
+    }
+}
+/* Apollonian sub-constellation */
+.trilogy-line {
+    background: #F4D98B;
+    height: 2px;
+    opacity: 0.85;
+    box-shadow: 0 0 8px #C4AF8050;
+}
+
+.trilogy .star {
+    color: #F4D98B;
+    text-shadow: 0 0 10px #C4AF8070;
+}
+
+.trilogy .star-label {
+    color: #E5D2A4;
+}
+
+/* Trilogy subcollection */
+.subcollection {
+    margin: 60px auto;
+    padding: 40px 25px;
+    border-top: 1px solid #343945;
+    border-bottom: 1px solid #343945;
+    text-align: center;
+}
+
+.subcollection h3 {
+    font-size: 32px;
+    font-weight: normal;
+    margin: 15px 0 30px;
+}
+
+.subcollection .eyebrow {
+    color: var(--accent);
+    font-size: 12px;
+}
+
+.trilogy-reading-order a {
+    display: block;
+    padding: 15px;
+    color: var(--text);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.trilogy-reading-order a span {
+    color: var(--accent);
+    margin-right: 10px;
+}
+
+.trilogy-reading-order a:hover {
+    color: var(--accent);
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Clean Slate | Kathryn Crawshaw</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+
+    <body>
+
+        <header>
+            <h1>Kathryn Crawshaw</h1>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="../poems.html" class="active">Poetry</a>
+                <a href="../collections.html">Collections</a>
+                <a href="../about.html">About</a>
+            </nav>
+        </header>
+
+        <main class="poem-page">
+
+            <a href="../poems.html" class="back-link">
+                ← Back to Poetry
+            </a>
+
+            <h2>Clean Slate</h2>
+
+            <time class="poem-date" datetime="2025-12-30">
+                December 30, 2025
+            </time>
+
+            <div class="poem-body">
+                <p>
+                    Walls of homes by the sand,<br>
+                    Life seemingly in your hand.<br>
+                    Copied and pasted brand,<br>
+                    Views everywhere you could stand.<br><br>
+
+                    Fundamental foundational bubble;<br>
+                    At least that’s what you thought.<br>
+                    Slippery soap is trouble,<br>
+                    When it’s all that’s taught.<br><br>
+                    
+                    A step outside greets you with a pop.<br>
+                    Suddenly refraction turns to reaction.<br><br>
+
+                    Lungs wheeze with new atmosphere.<br>
+                    Eyes water from a lack of distortion.<br>
+                    The heart tries to return, but can’t.<br><br>
+
+                    Outside, its new, its fresh, its putrid. <br>
+                    Beggars flood intersections,<br>
+                    Smells of foreign substances abundant.<br>
+                    Initial perception of covert disgust;<br>
+                    Plagued thoughts from remaining lust. <br><br>
+
+                    Scramble to salvage any suds left. <br>
+                    Not enough to blow another.<br>
+                    Use it to wash another’s hands,<br>
+                    Though yours remain soiled. <br>
+
+                </p>            
+            </div>
+        </main>
+        <script>
+            const backButton = document.querySelector(".back-link");
+
+            if (window.location.search.includes("from=collections")) {
+                backButton.href = "../collections.html";
+                backButton.textContent = "← Back to Collections";
+            }
+        </script>
+    </body>
+    </html>
+
+   
