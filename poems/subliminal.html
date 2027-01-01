@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Subliminal | Kathryn Crawshaw</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+
+    <body>
+
+        <header>
+            <h1>Kathryn Crawshaw</h1>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="../poems.html" class="active">Poetry</a>
+                <a href="../collections.html">Collections</a>
+                <a href="../about.html">About</a>
+            </nav>
+        </header>
+
+        <main class="poem-page">
+
+            <a href="../poems.html" class="back-link">
+                ← Back to Poetry
+            </a>
+
+            <h2>Subliminal</h2>
+
+            <time class="poem-date" datetime="2026-03-26">
+                March 13, 2026
+            </time>
+
+            <div class="poem-body">
+                <p>
+                    Mark the carvings; strict pathways <br>
+                    Deeply rooted indifferent of change<br>
+                    Standardized in our everyday<br>
+                    Force it into the leather-hard clay.<br><br>
+
+                    To mend the bend, grease may be<br>
+                    A substantial solution- temporarily <br>
+                    But to get the bone to slide properly,<br>
+                    Take it for an expert to see.<br><br>
+
+                    Brand new; unachievable, <br>
+                    For the bend is forced to mend, <br>
+                    But the bend cannot mend, <br>
+                    For the mend is forced to bend <br>
+                    The bend the mend's supposed to mend. <br>
+                    This mind bender; the sender;<br>
+                    The twisted twister;<br>
+                    Giver of all blisters;<br>
+                    From your brothers to your sisters,<br>
+                    All whom are bent, marked, betwixed,<br>
+                    Until our end. <br>
+
+                </p>            
+            </div>
+        </main>
+        <script>
+            const backButton = document.querySelector(".back-link");
+
+            if (window.location.search.includes("from=collections")) {
+                backButton.href = "../collections.html";
+                backButton.textContent = "← Back to Collections";
+            }
+        </script>
+    </body>
+    </html>

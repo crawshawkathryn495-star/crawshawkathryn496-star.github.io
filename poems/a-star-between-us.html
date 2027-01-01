@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>A Star Between Us | Kathryn Crawshaw</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+
+    <body>
+
+        <header>
+            <h1>Kathryn Crawshaw</h1>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="../poems.html" class="active">Poetry</a>
+                <a href="../collections.html">Collections</a>
+                <a href="../about.html">About</a>
+            </nav>
+        </header>
+
+        <main class="poem-page">
+
+            <a href="../poems.html" class="back-link">
+                ← Back to Poetry
+            </a>
+
+            <h2>A Star Between Us</h2>
+
+            <time class="poem-date" datetime="2025-11-16">
+                November 16, 2025
+            </time>
+
+            <div class="poem-body">
+                <p>                  
+                    I lifted my lens to the midnight sky,<br>
+                    Each fleeting star, I aimed to keep.<br>
+                    Time continued, indifferent in my eye,<br>
+                    Stealing our secrets in an endless sweep.<br><br>
+                    The shutter clicked, a fragile, futile plea;<br>
+                    False photos to frame in shattered glass.<br>
+                    Time will flee. The stars move eternally;<br>
+                    Their stories fade as the moments pass.<br><br>
+                    I was never truly able to rewind and resume,<br>
+                    No reel could return what she once gave.<br>
+                    Time has sealed all its echoes in gloom:<br>
+                    Golden ghosts that my greed will crave.<br><br>
+                    Desperate to savor yesterday’s fruitful bloom,<br>
+                    In waiting for her; I lost our time left to save.<br>
+                </p>            
+            </div>
+        </main>
+
+        <script>
+            const backButton = document.querySelector(".back-link");
+
+            if (window.location.search.includes("from=collections")) {
+                backButton.href = "../collections.html";
+                backButton.textContent = "← Back to Collections";
+            }
+        </script>
+    </body>
+    </html>

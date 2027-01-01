@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>"Exit Next Left" | Kathryn Crawshaw</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+
+    <body>
+
+        <header>
+            <h1>Kathryn Crawshaw</h1>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="../poems.html" class="active">Poetry</a>
+                <a href="../collections.html">Collections</a>
+                <a href="../about.html">About</a>
+            </nav>
+        </header>
+
+        <main class="poem-page">
+
+            <a href="../poems.html" class="back-link">
+                ← Back to Poetry
+            </a>
+
+            <h2>"Exit Next Left"</h2>
+
+            <time class="poem-date" datetime="2025-12-12">
+                December 12, 2025
+            </time>
+
+            <div class="poem-body">
+                <p>
+                    “Exit next left”: the familiar fainted font.<br>
+                    Turning into yesterday’s home, <br>
+                    Necessity emerges from want; <br>
+                    Awakens what’s left alone. <br><br>
+
+                    Bitter-sweet air from that restaurant,<br>
+                    Cleans dust from grandmas closet.<br>
+                    It clings to clothes;<br>
+                    Till it’s washed away the next day. <br><br>
+
+                    Take that turn again tomorrow.<br>
+                    Visit that restaurant next week.<br>
+                    Eat the same meals.<br>
+                    Read the same sign. <br>
+                    Cause that’s what it’s about…<br>
+                    Isn’t it? <br><br>
+
+                    Tomorrow try a new road. <br>
+                    Tomorrow try a new restaurant.<br>
+                    Tomorrow eat something new.<br>
+                    Tomorrow miss your exit. <br>
+                    …Tomorrow fails; Tomorrow cries;<br>
+                    Tomorrow lies. <br><br>
+
+                    Tomorrow, eat at that restaurant; <br>
+                    Today try something new. <br>
+                </p>            
+            </div>
+        </main>
+        <script>
+            const backButton = document.querySelector(".back-link");
+
+            if (window.location.search.includes("from=collections")) {
+                backButton.href = "../collections.html";
+                backButton.textContent = "← Back to Collections";
+            }
+        </script>
+    </body>
+    </html>
+
+   

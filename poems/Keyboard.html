@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Keyboard | Kathryn Crawshaw</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+
+    <body>
+
+        <header>
+            <h1>Kathryn Crawshaw</h1>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="../poems.html" class="active">Poetry</a>
+                <a href="../collections.html">Collections</a>
+                <a href="../about.html">About</a>
+            </nav>
+        </header>
+
+        <main class="poem-page">
+
+            <a href="../poems.html" class="back-link">
+                ← Back to Poetry
+            </a>
+
+            <h2>Keyboard</h2>
+
+            <time class="poem-date" datetime="2026-09-27">
+                September 27, 2026
+            </time>
+
+            <div class="poem-body">
+                <p>
+                    I sit in her corner<br>
+                    Collecting dust day by day. <br>
+                    I can’t remember last time when<br>
+                    One consistently came to play.<br><br>
+
+                    Dumping ground on the daily;<br>
+                    Car keys, papers, textbooks: <br>
+                    All friends to keep me company.<br><br>
+
+                    In the past I was his, <br>
+                    College dorm days; <br>
+                    I loved being covered in trash. <br>
+
+                    He gave me to her<br>
+                    Start of lessons age 6. <br>
+                    I was on all the time,<br>
+                    She couldn’t keep away. <br><br>
+
+                    Till one day, <br>
+                    Covered in the gray,<br>
+                    Smokey ash, <br>
+                    They took me away. <br><br>
+
+                    New skin now, <br>
+                    No more smell.<br>
+                    But when she comes to play, <br>
+                    It’s one piece on repeat.<br><br>
+
+                    Over and over<br>
+                    And over and <br>
+                    Over again. <br>
+                </p>            
+            </div>
+        </main>
+        <script>
+            const backButton = document.querySelector(".back-link");
+
+            if (window.location.search.includes("from=collections")) {
+                backButton.href = "../collections.html";
+                backButton.textContent = "← Back to Collections";
+            }
+        </script>
+    </body>
+    </html>
